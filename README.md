@@ -2,7 +2,7 @@
 
 A personal library of technical and non-fiction books. English only.
 
-**139 books across 15 categories** — last organized November 2026.
+**140 books across 16 categories** — last organized December 2026.
 
 ---
 
@@ -17,6 +17,7 @@ A personal library of technical and non-fiction books. English only.
 | economics-politics | 10 | Hayek, Graeber, political economy |
 | finance-quant | 4 | Quantitative finance, investing |
 | languages | 1 | English grammar |
+| medicine-forensics | 1 | Forensic medicine, toxicology |
 | philosophy | 1 | Genetics & human nature |
 | physics-math | 11 | Linear algebra, analysis, topology, geometry |
 | programming-languages | 13 | Java, JavaScript, Python, Scala, C++ |
@@ -94,6 +95,10 @@ A personal library of technical and non-fiction books. English only.
 ## Languages
 
 - [English Grammar in Use - Murphy  R](https://github.com/anshul-dying/books/blob/main/languages/English%20Grammar%20in%20Use%20-%20Murphy%20%20R.pdf)
+
+## Medicine Forensics
+
+- [Textbook of Forensic Medicine and Toxicology (5th Ed) - Krishan Vij](https://github.com/anshul-dying/books/blob/main/medicine-forensics/Textbook%20of%20Forensic%20Medicine%20and%20Toxicology%20%285th%20Ed%29%20-%20Krishan%20Vij.pdf)
 
 ## Philosophy
 
